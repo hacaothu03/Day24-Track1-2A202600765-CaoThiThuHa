@@ -1,0 +1,9 @@
+# Harm Map Worksheet 03 - Workday / Mobley lawsuit
+
+| High-risk moment | Stakeholder bi anh huong | Failure mode | Layer bat dau loi | Harm lens | Harm xay ra la gi? | Severity | Scale | Probability | Frequency | Vi sao? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ATS/screening tool xep hang hoac loc ung vien truoc vong phong van | Ung vien tren 40 tuoi, ung vien Black, ung vien co disability | Bias / fairness | Model | Opportunity loss | Ung vien co the bi loai hang loat neu model/rule/proxy bat loi voi tuoi, race, disability, career gap hoac employment history. | High | High | Medium | High | Hiring platforms co the duoc dung boi nhieu cong ty; neu bias ton tai, harm co the lap lai qua nhieu don ung tuyen. |
+| He thong dung proxy nhu gap trong lich su lam viec, keyword, score match | Ung vien co career path phi tuyen tinh, disability, nguoi lon tuoi | Bias / fairness | Grounding | Dignity loss | Cac dac diem khong phai nang luc that co the tro thanh proxy cho protected traits va lam ung vien bi danh gia thap. | High | High | Medium | Medium | Proxy discrimination kho chung minh vi nha cung cap va employer co the noi model khong dung truc tiep tuoi/race/disability. |
+| Ung vien bi reject tu dong/nhanh nhung khong co ly do ro | Ung vien bi reject | Escalation failure | UX | Opportunity loss | Ung vien khong biet minh bi loai vi thieu tieu chi nao, khong co kenh sua loi hoac appeal hieu qua. | High | High | High | High | Neu rejection den tu ATS, ung vien thuong chi nhan email chung chung hoac im lang, nen harm kho dao nguoc. |
+| Vendor, employer va human reviewer chia nho trach nhiem | Ung vien, employer, vendor | Accountability gap | Safety | Legal / trust harm | Khong ro ai chiu trach nhiem khi AI screening gay disparate impact: employer, vendor hay ca hai. | High | High | Medium | Medium | Workday case quan trong vi dat cau hoi vendor co the bi xem nhu ben tham gia quyet dinh tuyen dung hay khong. |
+

@@ -1,0 +1,9 @@
+# Harm Map Worksheet 01 - Amazon AI recruiting tool
+
+| High-risk moment | Stakeholder bi anh huong | Failure mode | Layer bat dau loi | Harm lens | Harm xay ra la gi? | Severity | Scale | Probability | Frequency | Vi sao? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Model cham diem CV truoc khi recruiter xem | Ung vien nu va ung vien co profile khac mau lich su | Bias / fairness | Model | Opportunity loss | Ung vien co nang luc bi ha diem hoac bi loai truoc vong phong van vi model hoc bias tu du lieu tuyen dung cu. | High | High | High | High | Hiring la quyet dinh he trong. Neu cong cu duoc dung o quy mo Amazon, loi co the lap lai tren nhieu vi tri va nhieu dot tuyen. |
+| He thong dung tin hieu proxy tu CV | Ung vien tu truong/to chuc phu nu, ung vien co ngon ngu khac pattern cu | Bias / fairness | Grounding | Dignity loss | CV bi danh gia thap khong vi nang luc ma vi cac tu khoa/proxy lien quan den gioi hoac nhom xa hoi. | High | Medium | Medium | Medium | Proxy bias kho phat hien, nhung trong case nay da co dau hieu he thong phat hien va ha diem cac tu khoa nhu "women's". |
+| Recruiter tin vao ranking cua AI | Recruiter, hiring manager, ung vien | Over-reliance | UX | Opportunity loss | Human co the xem score nhu bang chung khach quan va khong kiem tra lai ly do model cham thap. | High | High | Medium | High | Neu UI trinh bay score nhu ket qua "objective", reviewer de tin theo va scale cua loi tang len. |
+| Sua mot so tu khoa bias nhung khong audit toan dien | Amazon, ung vien | Escalation failure | Safety | Legal / fairness harm | Loai bo vai feature ro rang khong dam bao model het bias vi bias co the chuyen sang proxy khac. | High | High | Medium | Medium | Case cho thay team khong chac co the ngan cac van de tuong tu xuat hien lai, nen cuoi cung khong dung cong cu. |
+
